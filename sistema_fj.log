@@ -1,0 +1,270 @@
+2026-12-03 07:43:50,795 | INFO | EVENTO | Auditoría iniciada.
+2026-12-03 07:43:50,797 | INFO | EVENTO | Cliente registrado: Laura Méndez
+2026-12-03 07:43:50,797 | INFO | EVENTO | Laura Méndez (1020304050)
+2026-12-03 07:43:50,798 | INFO | EVENTO | Cliente registrado: Carlos Ríos
+2026-12-03 07:43:50,798 | INFO | EVENTO | Carlos Ríos (9001234567)
+2026-12-03 07:43:50,799 | ERROR | ERROR | Los datos suministrados no son válidos: documento o nombre vacío/corto
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 63, in cliente_invalido
+    raise error
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 61, in cliente_invalido
+    ClienteParticular("123", "Sin correo", "correo-invalido", idioma)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\clientes.py", line 19, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\clientes.py", line 39, in validar
+    raise DatosInvalidosError(self._idioma, self._idioma.texto("detail_bad_customer"))
+excepciones.DatosInvalidosError: Los datos suministrados no son válidos: documento o nombre vacío/corto
+2026-12-03 07:43:50,826 | INFO | EVENTO | Servicio registrado: Reserva de sala
+2026-12-03 07:43:50,827 | INFO | EVENTO | Reserva de sala: sala equipada, tarifa por hora más alistamiento
+2026-12-03 07:43:50,827 | INFO | EVENTO | Servicio registrado: Alquiler de equipo
+2026-12-03 07:43:50,827 | INFO | EVENTO | Alquiler de equipo: alquiler de equipo con recargo operativo del 5%
+2026-12-03 07:43:50,828 | INFO | EVENTO | Servicio registrado: Asesoría especializada
+2026-12-03 07:43:50,828 | INFO | EVENTO | Asesoría especializada: acompañamiento profesional especializado
+2026-12-03 07:43:50,828 | INFO | EVENTO | Servicio registrado: Soporte de infraestructura
+2026-12-03 07:43:50,828 | INFO | EVENTO | Soporte de infraestructura: soporte técnico con recargo de atención del 15%
+2026-12-03 07:43:50,829 | ERROR | ERROR | Los datos suministrados no son válidos: código, nombre o tarifa inválidos
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 73, in <lambda>
+    registrar_resultado(8, "Creación de servicio inválido" if idioma.idioma == "es" else "Invalid service creation", lambda: ReservaSala("BAD", "Servicio defectuoso", 0, True, idioma))
+                                                                                                                             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 20, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 44, in validar
+    raise DatosInvalidosError(self._idioma, self._idioma.texto("detail_bad_service"))
+excepciones.DatosInvalidosError: Los datos suministrados no son válidos: código, nombre o tarifa inválidos
+2026-12-03 07:43:50,832 | INFO | EVENTO | Reserva RS-001 creada para Carlos Ríos.
+2026-12-03 07:43:50,832 | INFO | EVENTO | Reserva RS-001 confirmada.
+2026-12-03 07:43:50,832 | INFO | EVENTO | Liquidación calculada: subtotal=175000.00, IVA=31587.50, total=197837.50. Total=197837.50
+2026-12-03 07:43:50,833 | INFO | EVENTO | Total=122570.00
+2026-12-03 07:43:50,834 | ERROR | ERROR | La reserva no es válida: confirmación imposible por indisponibilidad
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 103, in reserva_no_disponible
+    reserva.confirmar()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 65, in confirmar
+    self._servicio.comprobar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 49, in comprobar_disponibilidad
+    raise ServicioNoDisponibleError(self._idioma, self._nombre)
+excepciones.ServicioNoDisponibleError: El servicio no está disponible: Servicio temporalmente suspendido
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 106, in reserva_no_disponible
+    raise ReservaInvalidaError(idioma, idioma.texto("detail_unavailable_reservation")) from err
+excepciones.ReservaInvalidaError: La reserva no es válida: confirmación imposible por indisponibilidad
+2026-12-03 07:43:50,836 | INFO | EVENTO | Reserva RS-002 creada para Laura Méndez.
+2026-12-03 07:43:50,836 | INFO | EVENTO | Reserva RS-002 cancelada.
+2026-12-03 07:43:50,837 | ERROR | ERROR | La operación solicitada no está permitida.
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\gestor.py", line 113, in operacion_administrativa_prohibida
+    raise OperacionNoPermitidaError(self._idioma)
+excepciones.OperacionNoPermitidaError: La operación solicitada no está permitida.
+2026-12-03 07:43:50,839 | ERROR | ERROR | No fue posible completar el cálculo: Los importes y porcentajes deben ser valores no negativos.
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 127, in calculo_invalido
+    return liquidacion.calcular(-1000.0, descuento=10)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\AppData\Local\Programs\Python\Python315\Lib\functools.py", line 1112, in __call__
+    return method(*args, **kwargs)
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 115, in calcular
+    return self._calcular_importes(float(base), float(descuento), float(recargo))
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\gpt\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 129, in _calcular_importes
+    raise CalculoInconsistenteError(self._idioma, self._idioma.texto("invalid_amount"))
+excepciones.CalculoInconsistenteError: No fue posible completar el cálculo: Los importes y porcentajes deben ser valores no negativos.
+2026-12-03 07:43:50,842 | INFO | EVENTO | Auditoría finalizada.
+2026-12-03 09:43:18,963 | INFO | EVENTO | Auditoría iniciada.
+2026-12-03 09:43:18,965 | INFO | EVENTO | Cliente registrado: Laura Méndez
+2026-12-03 09:43:18,965 | INFO | EVENTO | Laura Méndez (1020304050)
+2026-12-03 09:43:18,966 | INFO | EVENTO | Cliente registrado: Carlos Ríos
+2026-12-03 09:43:18,966 | INFO | EVENTO | Carlos Ríos (9001234567)
+2026-12-03 09:43:18,968 | ERROR | ERROR | Los datos suministrados no son válidos: documento o nombre vacío/corto
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 63, in cliente_invalido
+    raise error
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 61, in cliente_invalido
+    ClienteParticular("123", "Sin correo", "correo-invalido", idioma)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\clientes.py", line 19, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\clientes.py", line 39, in validar
+    raise DatosInvalidosError(self._idioma, self._idioma.texto("detail_bad_customer"))
+excepciones.DatosInvalidosError: Los datos suministrados no son válidos: documento o nombre vacío/corto
+2026-12-03 09:43:18,988 | INFO | EVENTO | Servicio registrado: Reserva de sala
+2026-12-03 09:43:18,988 | INFO | EVENTO | Reserva de sala: sala equipada, tarifa por hora más alistamiento
+2026-12-03 09:43:18,989 | INFO | EVENTO | Servicio registrado: Alquiler de equipo
+2026-12-03 09:43:18,989 | INFO | EVENTO | Alquiler de equipo: alquiler de equipo con recargo operativo del 5%
+2026-12-03 09:43:18,990 | INFO | EVENTO | Servicio registrado: Asesoría especializada
+2026-12-03 09:43:18,990 | INFO | EVENTO | Asesoría especializada: acompañamiento profesional especializado
+2026-12-03 09:43:18,990 | INFO | EVENTO | Servicio registrado: Soporte de infraestructura
+2026-12-03 09:43:18,990 | INFO | EVENTO | Soporte de infraestructura: soporte técnico con recargo de atención del 15%
+2026-12-03 09:43:18,991 | ERROR | ERROR | Los datos suministrados no son válidos: código, nombre o tarifa inválidos
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 73, in <lambda>
+    registrar_resultado(8, "Creación de servicio inválido" if idioma.idioma == "es" else "Invalid service creation", lambda: ReservaSala("BAD", "Servicio defectuoso", 0, True, idioma))
+                                                                                                                             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 20, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 44, in validar
+    raise DatosInvalidosError(self._idioma, self._idioma.texto("detail_bad_service"))
+excepciones.DatosInvalidosError: Los datos suministrados no son válidos: código, nombre o tarifa inválidos
+2026-12-03 09:43:18,994 | INFO | EVENTO | Reserva RS-001 creada para Carlos Ríos.
+2026-12-03 09:43:18,994 | INFO | EVENTO | Reserva RS-001 confirmada.
+2026-12-03 09:43:18,995 | INFO | EVENTO | Liquidación calculada: subtotal=175000.00, IVA=31587.50, total=197837.50. Total=197837.50
+2026-12-03 09:43:18,995 | INFO | EVENTO | Total=122570.00
+2026-12-03 09:43:18,998 | ERROR | ERROR | La reserva no es válida: confirmación imposible por indisponibilidad
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 103, in reserva_no_disponible
+    reserva.confirmar()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 65, in confirmar
+    self._servicio.comprobar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 49, in comprobar_disponibilidad
+    raise ServicioNoDisponibleError(self._idioma, self._nombre)
+excepciones.ServicioNoDisponibleError: El servicio no está disponible: Servicio temporalmente suspendido
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 106, in reserva_no_disponible
+    raise ReservaInvalidaError(idioma, idioma.texto("detail_unavailable_reservation")) from err
+excepciones.ReservaInvalidaError: La reserva no es válida: confirmación imposible por indisponibilidad
+2026-12-03 09:43:19,001 | INFO | EVENTO | Reserva RS-002 creada para Laura Méndez.
+2026-12-03 09:43:19,001 | INFO | EVENTO | Reserva RS-002 cancelada.
+2026-12-03 09:43:19,001 | ERROR | ERROR | La operación solicitada no está permitida.
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\gestor.py", line 113, in operacion_administrativa_prohibida
+    raise OperacionNoPermitidaError(self._idioma)
+excepciones.OperacionNoPermitidaError: La operación solicitada no está permitida.
+2026-12-03 09:43:19,003 | ERROR | ERROR | No fue posible completar el cálculo: Los importes y porcentajes deben ser valores no negativos.
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 127, in calculo_invalido
+    return liquidacion.calcular(-1000.0, descuento=10)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\AppData\Local\Programs\Python\Python315\Lib\functools.py", line 1112, in __call__
+    return method(*args, **kwargs)
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 115, in calcular
+    return self._calcular_importes(float(base), float(descuento), float(recargo))
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 129, in _calcular_importes
+    raise CalculoInconsistenteError(self._idioma, self._idioma.texto("invalid_amount"))
+excepciones.CalculoInconsistenteError: No fue posible completar el cálculo: Los importes y porcentajes deben ser valores no negativos.
+2026-12-03 09:43:19,006 | INFO | EVENTO | Auditoría finalizada.
+2026-12-03 15:31:21,754 | INFO | EVENT | Audit started.
+2026-12-03 15:31:21,756 | INFO | EVENT | Customer registered: Laura Méndez
+2026-12-03 15:31:21,757 | INFO | EVENT | Laura Méndez (1020304050)
+2026-12-03 15:31:21,757 | INFO | EVENT | Customer registered: Carlos Ríos
+2026-12-03 15:31:21,758 | INFO | EVENT | Carlos Ríos (9001234567)
+2026-12-03 15:31:21,759 | ERROR | ERROR | The supplied data is invalid: identification or name is empty/too short
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 63, in cliente_invalido
+    raise error
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 61, in cliente_invalido
+    ClienteParticular("123", "Sin correo", "correo-invalido", idioma)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\clientes.py", line 19, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\clientes.py", line 39, in validar
+    raise DatosInvalidosError(self._idioma, self._idioma.texto("detail_bad_customer"))
+excepciones.DatosInvalidosError: The supplied data is invalid: identification or name is empty/too short
+2026-12-03 15:31:21,788 | INFO | EVENT | Service registered: Room reservation
+2026-12-03 15:31:21,788 | INFO | EVENT | Room reservation: equipped room, hourly rate plus setup fee
+2026-12-03 15:31:21,788 | INFO | EVENT | Service registered: Equipment rental
+2026-12-03 15:31:21,789 | INFO | EVENT | Equipment rental: equipment rental with a 5% operating surcharge
+2026-12-03 15:31:21,789 | INFO | EVENT | Service registered: Specialized consulting
+2026-12-03 15:31:21,789 | INFO | EVENT | Specialized consulting: specialized professional consulting
+2026-12-03 15:31:21,789 | INFO | EVENT | Service registered: Infrastructure support
+2026-12-03 15:31:21,790 | INFO | EVENT | Infrastructure support: technical support with a 15% service surcharge
+2026-12-03 15:31:21,790 | ERROR | ERROR | The supplied data is invalid: invalid service code, name or rate
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 73, in <lambda>
+    registrar_resultado(8, "Creación de servicio inválido" if idioma.idioma == "es" else "Invalid service creation", lambda: ReservaSala("BAD", "Servicio defectuoso", 0, True, idioma))
+                                                                                                                             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 20, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 44, in validar
+    raise DatosInvalidosError(self._idioma, self._idioma.texto("detail_bad_service"))
+excepciones.DatosInvalidosError: The supplied data is invalid: invalid service code, name or rate
+2026-12-03 15:31:21,795 | INFO | EVENT | Reservation RS-001 created for Carlos Ríos.
+2026-12-03 15:31:21,796 | INFO | EVENT | Reservation RS-001 confirmed.
+2026-12-03 15:31:21,797 | INFO | EVENT | Billing calculated: subtotal=175000.00, VAT=31587.50, total=197837.50. Total=197837.50
+2026-12-03 15:31:21,798 | INFO | EVENT | Total=122570.00
+2026-12-03 15:31:21,799 | ERROR | ERROR | The reservation is invalid: reservation cannot be confirmed because the service is unavailable
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 103, in reserva_no_disponible
+    reserva.confirmar()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 65, in confirmar
+    self._servicio.comprobar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\servicios.py", line 49, in comprobar_disponibilidad
+    raise ServicioNoDisponibleError(self._idioma, self._nombre)
+excepciones.ServicioNoDisponibleError: The service is unavailable: Servicio temporalmente suspendido
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 106, in reserva_no_disponible
+    raise ReservaInvalidaError(idioma, idioma.texto("detail_unavailable_reservation")) from err
+excepciones.ReservaInvalidaError: The reservation is invalid: reservation cannot be confirmed because the service is unavailable
+2026-12-03 15:31:21,801 | INFO | EVENT | Reservation RS-002 created for Laura Méndez.
+2026-12-03 15:31:21,801 | INFO | EVENT | Reservation RS-002 cancelled.
+2026-12-03 15:31:21,802 | ERROR | ERROR | The requested operation is not allowed.
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\gestor.py", line 113, in operacion_administrativa_prohibida
+    raise OperacionNoPermitidaError(self._idioma)
+excepciones.OperacionNoPermitidaError: The requested operation is not allowed.
+2026-12-03 15:31:21,804 | ERROR | ERROR | The calculation could not be completed: Amounts and percentages must be non-negative values.
+Traceback (most recent call last):
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 25, in registrar_resultado
+    resultado = accion()
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\main.py", line 127, in calculo_invalido
+    return liquidacion.calcular(-1000.0, descuento=10)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\AppData\Local\Programs\Python\Python315\Lib\functools.py", line 1112, in __call__
+    return method(*args, **kwargs)
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 115, in calcular
+    return self._calcular_importes(float(base), float(descuento), float(recargo))
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ronal Díaz\OneDrive - Universidad Nacional Abierta y a Distancia\Escritorio\UNAD\3er Semestre\Programación\tarea 4\Desarrollo tarea 4\software-fj-unificado-respuesta-1\software_fj_unificado\reservas.py", line 129, in _calcular_importes
+    raise CalculoInconsistenteError(self._idioma, self._idioma.texto("invalid_amount"))
+excepciones.CalculoInconsistenteError: The calculation could not be completed: Amounts and percentages must be non-negative values.
+2026-12-03 15:31:21,807 | INFO | EVENT | Audit finished.
